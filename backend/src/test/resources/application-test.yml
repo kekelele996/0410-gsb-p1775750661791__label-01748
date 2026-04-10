@@ -1,0 +1,15 @@
+# 测试环境配置
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+
+jwt:
+  secret: ${JWT_SECRET:test-jwt-secret-key-for-testing-only}
+  expiration: 86400000
+
+logging:
+  level:
+    com.warehouse: debug
